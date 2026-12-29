@@ -1,0 +1,4 @@
+asset_id,device_name,device_type,owner_alias,location_zone,network_segment,manufacturer,model,firmware_version,firmware_support_status,mfa_status,credential_status,remote_access,data_sensitivity,physical_safety_impact,internet_exposure,known_vulnerability,last_reviewed,evidence_reference,notes
+SIM-001,Demo smart plug,smart_plug,Demo owner,Reviewed,IoT,Reviewed,Reviewed,Reviewed,Supported,Enabled,Unique,Reviewed,Reviewed,Reviewed,None,Reviewed,Reviewed,Reviewed,Reviewed
+SIM-002,Demo indoor camera,camera,Demo owner,Reviewed,IoT,Reviewed,Reviewed,Reviewed,Unknown,Enabled,Unique,Reviewed,Reviewed,Reviewed,Unknown,Reviewed,Reviewed,Reviewed,Reviewed
+SIM-003,Unidentified device,unidentified_device,Unknown,Reviewed,IoT,Reviewed,Reviewed,Reviewed,Supported,Unknown,Unique,Reviewed,Reviewed,Reviewed,None,Reviewed,Reviewed,Reviewed,Reviewed

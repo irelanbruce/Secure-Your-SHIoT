@@ -1,0 +1,23 @@
+{
+  "status": "needs_review",
+  "records": 3,
+  "errors": [],
+  "needs_review": [
+    {
+      "row": 3,
+      "asset_id": "SIM-002",
+      "fields": [
+        "firmware_support_status",
+        "internet_exposure"
+      ]
+    },
+    {
+      "row": 4,
+      "asset_id": "SIM-003",
+      "fields": [
+        "owner_alias",
+        "mfa_status"
+      ]
+    }
+  ]
+}

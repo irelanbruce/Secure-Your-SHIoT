@@ -1,0 +1,13 @@
+{
+  "test": "RB-001 offline end-to-end simulation",
+  "synthetic_data": true,
+  "rows": 3,
+  "status": "needs_review",
+  "review_records": 2,
+  "errors": 0,
+  "negative_tests": [
+    "duplicate: PASS",
+    "missing_name: PASS"
+  ],
+  "limitations": "No router export reconciliation, live network access, AI inference, or risk scoring performed."
+}
