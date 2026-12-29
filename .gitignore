@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+*.tmp
+demo_report.json
+private/
+real_inventory*.csv
+*_private.csv
+*_secrets.*
