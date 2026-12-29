@@ -1,43 +1,27 @@
-# Secure Your SHIoT | IoT Security Operations Toolkit
+# Phase 4 | Scenario-to-Runbook Routing Prototype
 
-**AI-assisted cybersecurity portfolio project by Bruce Irelan**  
-**Release:** RB-001 prototype v0.1 | **Status:** Offline validation demo, not a production security tool
+This is an **offline, deterministic Python rules engine**, not a generative AI integration or live threat detector. Microsoft Copilot assisted with code and test creation.
 
-Convert smart-home cybersecurity guidance into operational playbooks, runbooks, and testable Python automation.
+## Demonstrated
+- Scenario keyword classification and routing to existing runbooks.
+- Explicit `unclassified` outcome when evidence is insufficient.
+- JSON report generation with mandatory human review and no authorized device actions.
+- Reproducible unit tests and fictional scenario fixtures.
 
-## What works today
-- PB-001: Asset Discovery and Risk Assessment design.
-- RB-001: Authorized IoT device discovery and inventory reconciliation procedure.
-- Offline Python validator checks the 20-column inventory schema, missing fields, duplicate IDs, and fields requiring review.
-- Synthetic evidence demonstrates three records processed, two flagged for review, zero validation errors.
-
-## Repository map
-- `docs/playbooks/PB-001.md`: assessment policy and illustrative risk rubric.
-- `docs/runbooks/RB-001.md`: step-by-step authorized workflow.
-- `src/rb001_inventory_validator.py`: offline CSV validator.
-- `templates/device_inventory.csv`: blank 20-column CSV.
-- `examples/synthetic_inventory.csv`: fictional sample only.
-- `tests/test_validator.py`: automated regression tests.
-- `evidence/`: reproducible synthetic test outputs.
-
-## Quick start (Python 3.9+, standard library only)
+## Quick start (Python 3.9+, no dependencies)
 ```bash
-python src/rb001_inventory_validator.py examples/synthetic_inventory.csv --output demo_report.json
 python -m unittest discover -s tests -v
+python src/scenario_router.py --scenario "Unknown device appeared on my network" --output demo_report.json
 ```
-Expected sample: `status: needs_review`, `records: 3`, two review entries, zero errors. `demo_report.json` is generated locally and ignored by Git.
 
-## Security and privacy
-This tool **does not** scan networks, detect intrusions, assign risk scores, or change devices. Run it only on authorized inventory data. Never commit actual device identifiers, home-network exports, credentials, tokens, personal data, or private assessment reports to public GitHub. `.gitignore` excludes common private filenames but is not a substitute for manual review.
+## Human oversight gate
+Every output includes `human_review_required: true`, `approval_status: pending_human_review`, and `consequential_actions_permitted: false`. A human must validate evidence and explicitly approve any real-world action outside this prototype. **The tool never changes device configurations.**
 
-## AI transparency
-Microsoft Copilot assisted with documentation, code, and test design. Python validation is deterministic, not AI-based. Human review is required for security conclusions and remediation. No live-device integration has been demonstrated.
+## Known limitations
+Keyword rules can miss synonyms or produce false positives. No calibrated risk scoring, model inference, device access, or automated remediation. Reports are based on unverified descriptions, not observed incidents. Never enter actual passwords, private logs, or identifying home-network data into public demonstrations.
 
-## Roadmap
-1. Extend PB-001 with evidence-backed risk triage and private remediation tracking.
-2. Expand remaining runbooks and validate manufacturer-specific guidance.
-3. Build an interactive GitHub Pages demo using synthetic scenarios.
-4. Evaluate an AI assistant against controlled examples and disclose limitations.
+## Next milestone
+Test an optional generative AI explanation layer with sanitized inputs, provenance, and human review. Do not call this prototype an AI classifier until a real model is integrated and evaluated.
 
-## Attribution
-Derived from Bruce Irelan's *Secure Your SHIoT* manuscript. Project resources are intended to be hosted exclusively on GitHub/GitHub Pages. No inactive domains or retired service links are included.
+## Publishing
+Upload `src/scenario_router.py`, `tests/test_scenario_router.py`, `examples/scenarios.json`, and adapt README text to the existing GitHub repository. No retired website references.

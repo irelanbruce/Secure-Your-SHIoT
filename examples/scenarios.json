@@ -1,0 +1,22 @@
+[
+  {
+    "id": "unknown_device",
+    "synthetic": true,
+    "description": "Unknown device appeared on my network"
+  },
+  {
+    "id": "camera",
+    "synthetic": true,
+    "description": "Camera has a suspicious login"
+  },
+  {
+    "id": "traffic",
+    "synthetic": true,
+    "description": "Unexpected outbound traffic from an IoT device"
+  },
+  {
+    "id": "ambiguous",
+    "synthetic": true,
+    "description": "My smart device seems odd"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "report_type": "synthetic_scenario_triage",
+  "generated_utc": "GENERATED_AT_RUNTIME",
+  "assessment": {
+    "input_description": "Unknown device appeared on my network",
+    "classification": [
+      "unknown_device"
+    ],
+    "recommended_runbooks": [
+      "RB-001",
+      "RB-005"
+    ],
+    "review_questions": [
+      "Investigate ownership and inventory reconciliation."
+    ],
+    "human_review_required": true,
+    "approval_status": "pending_human_review",
+    "consequential_actions_permitted": false,
+    "uncertainty": "Keyword matches are leads, not verified incident findings.",
+    "evidence_status": "unverified_user_description",
+    "engine": "deterministic_rules_v0.1",
+    "ai_inference_used": false
+  },
+  "reviewer_name": null,
+  "review_decision": null,
+  "approved_action": null,
+  "evidence_references": [],
+  "disclaimer": "Educational decision support only. No live systems accessed or actions authorized."
+}
